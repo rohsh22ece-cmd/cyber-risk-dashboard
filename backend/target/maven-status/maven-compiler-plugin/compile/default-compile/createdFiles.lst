@@ -1,0 +1,6 @@
+com/zerotrust/backend/repository/RiskRepository.class
+com/zerotrust/backend/DataLoader.class
+com/zerotrust/backend/BackendApplication.class
+com/zerotrust/backend/controller/RiskController.class
+com/zerotrust/backend/entity/Risk.class
+com/zerotrust/backend/service/RiskService.class

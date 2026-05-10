@@ -1,0 +1,6 @@
+/Users/waheedjmaniyar/Desktop/cyber-risk-tool/backend/src/main/java/com/zerotrust/backend/BackendApplication.java
+/Users/waheedjmaniyar/Desktop/cyber-risk-tool/backend/src/main/java/com/zerotrust/backend/DataLoader.java
+/Users/waheedjmaniyar/Desktop/cyber-risk-tool/backend/src/main/java/com/zerotrust/backend/controller/RiskController.java
+/Users/waheedjmaniyar/Desktop/cyber-risk-tool/backend/src/main/java/com/zerotrust/backend/entity/Risk.java
+/Users/waheedjmaniyar/Desktop/cyber-risk-tool/backend/src/main/java/com/zerotrust/backend/repository/RiskRepository.java
+/Users/waheedjmaniyar/Desktop/cyber-risk-tool/backend/src/main/java/com/zerotrust/backend/service/RiskService.java
